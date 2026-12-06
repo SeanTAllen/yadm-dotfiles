@@ -80,3 +80,5 @@ end
 
 # claude fix
 set -gx CLAUDE_CODE_DISABLE_ADAPTIVE_THINKING 1
+
+set -gx SESSION_ARCHIVE_REMOTE git@github.com:SeanTAllen/agent-sessions.git
